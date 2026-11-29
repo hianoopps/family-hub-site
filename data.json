@@ -899,6 +899,13 @@
     "category": "Groceries",
     "note": "Groceries",
     "cur": "SAR"
+   },
+   "e1795965686402": {
+    "date": "2026-11-29",
+    "amount": 400,
+    "category": "Transport & Fuel",
+    "note": "Car oil",
+    "cur": "SAR"
    }
   },
   "school_done": {
