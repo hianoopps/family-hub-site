@@ -885,6 +885,13 @@
     "category": "Housing & Utilities",
     "note": "Housing & Utilities",
     "cur": "SAR"
+   },
+   "e1795955626331": {
+    "date": "2026-11-29",
+    "amount": 200,
+    "category": "Groceries",
+    "note": "Groceries",
+    "cur": "SAR"
    }
   },
   "school_done": {
