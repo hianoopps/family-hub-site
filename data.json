@@ -906,6 +906,13 @@
     "category": "Transport & Fuel",
     "note": "Car oil",
     "cur": "SAR"
+   },
+   "e1796034342973": {
+    "date": "2026-11-30",
+    "amount": 60,
+    "category": "Food & Dining",
+    "note": "Food & Dining",
+    "cur": "SAR"
    }
   },
   "school_done": {
