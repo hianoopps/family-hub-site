@@ -920,6 +920,13 @@
     "category": "Food & Dining",
     "note": "Food & Dining",
     "cur": "SAR"
+   },
+   "e1796157136327": {
+    "date": "2026-12-01",
+    "amount": 140,
+    "category": "Transport & Fuel",
+    "note": "Car bulb",
+    "cur": "SAR"
    }
   },
   "school_done": {
