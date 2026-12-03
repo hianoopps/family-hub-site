@@ -934,6 +934,13 @@
     "category": "Groceries",
     "note": "Groceries",
     "cur": "SAR"
+   },
+   "e1796290120054": {
+    "date": "2026-12-03",
+    "amount": 40,
+    "category": "Food & Dining",
+    "note": "Al baik",
+    "cur": "SAR"
    }
   },
   "school_done": {
