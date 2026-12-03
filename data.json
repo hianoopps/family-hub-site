@@ -927,6 +927,13 @@
     "category": "Transport & Fuel",
     "note": "Car bulb",
     "cur": "SAR"
+   },
+   "e1796290105897": {
+    "date": "2026-12-03",
+    "amount": 145,
+    "category": "Groceries",
+    "note": "Groceries",
+    "cur": "SAR"
    }
   },
   "school_done": {
