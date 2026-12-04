@@ -955,6 +955,13 @@
     "category": "Food & Dining",
     "note": "Hot pot",
     "cur": "SAR"
+   },
+   "e1796417186369": {
+    "date": "2026-12-04",
+    "amount": 54,
+    "category": "Groceries",
+    "note": "Groceries",
+    "cur": "SAR"
    }
   },
   "school_done": {
