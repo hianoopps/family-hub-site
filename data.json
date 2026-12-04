@@ -962,6 +962,13 @@
     "category": "Groceries",
     "note": "Groceries",
     "cur": "SAR"
+   },
+   "e1796417218268": {
+    "date": "2026-12-04",
+    "amount": 173,
+    "category": "Transport & Fuel",
+    "note": "Petrol",
+    "cur": "SAR"
    }
   },
   "school_done": {
