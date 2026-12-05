@@ -969,6 +969,13 @@
     "category": "Transport & Fuel",
     "note": "Petrol",
     "cur": "SAR"
+   },
+   "e1796500573056": {
+    "date": "2026-12-05",
+    "amount": 104,
+    "category": "Groceries",
+    "note": "Othaim",
+    "cur": "SAR"
    }
   },
   "school_done": {
