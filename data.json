@@ -976,6 +976,13 @@
     "category": "Groceries",
     "note": "Othaim",
     "cur": "SAR"
+   },
+   "e1796588209926": {
+    "date": "2026-12-06",
+    "amount": 99,
+    "category": "Food & Dining",
+    "note": "Food & Dining",
+    "cur": "SAR"
    }
   },
   "school_done": {
