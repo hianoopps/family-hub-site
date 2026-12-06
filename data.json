@@ -983,6 +983,13 @@
     "category": "Food & Dining",
     "note": "Food & Dining",
     "cur": "SAR"
+   },
+   "e1796588226303": {
+    "date": "2026-12-06",
+    "amount": 65,
+    "category": "Gifts",
+    "note": "Gifts",
+    "cur": "SAR"
    }
   },
   "school_done": {
