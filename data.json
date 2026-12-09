@@ -1004,6 +1004,13 @@
     "category": "Groceries",
     "note": "Lulu",
     "cur": "SAR"
+   },
+   "e1796806597220": {
+    "date": "2026-12-09",
+    "amount": 19,
+    "category": "Food & Dining",
+    "note": "Food & Dining",
+    "cur": "SAR"
    }
   },
   "school_done": {
