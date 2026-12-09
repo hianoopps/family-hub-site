@@ -997,6 +997,13 @@
     "category": "Shopping",
     "note": "Dress Archana’s",
     "cur": "SAR"
+   },
+   "e1796806588083": {
+    "date": "2026-12-09",
+    "amount": 290,
+    "category": "Groceries",
+    "note": "Lulu",
+    "cur": "SAR"
    }
   },
   "school_done": {
