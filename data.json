@@ -1032,6 +1032,13 @@
     "category": "Shopping",
     "note": "Redtag",
     "cur": "SAR"
+   },
+   "e1797147477764": {
+    "date": "2026-12-12",
+    "amount": 258,
+    "category": "Gifts",
+    "note": "To home",
+    "cur": "SAR"
    }
   },
   "school_done": {
