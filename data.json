@@ -1053,6 +1053,13 @@
     "category": "Gifts",
     "note": "To home",
     "cur": "SAR"
+   },
+   "e1797147581249": {
+    "date": "2026-12-13",
+    "amount": 3760,
+    "category": "Transport & Fuel",
+    "note": "Ticket to India",
+    "cur": "SAR"
    }
   },
   "school_done": {
