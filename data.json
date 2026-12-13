@@ -1060,6 +1060,13 @@
     "category": "Transport & Fuel",
     "note": "Ticket to India",
     "cur": "SAR"
+   },
+   "e1797147596631": {
+    "date": "2026-12-13",
+    "amount": 6100,
+    "category": "Shopping",
+    "note": "Gold",
+    "cur": "SAR"
    }
   },
   "school_done": {
