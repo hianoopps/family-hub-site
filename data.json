@@ -1025,6 +1025,13 @@
     "category": "Food & Dining",
     "note": "Food & Dining",
     "cur": "SAR"
+   },
+   "e1797147426161": {
+    "date": "2026-12-12",
+    "amount": 258,
+    "category": "Shopping",
+    "note": "Redtag",
+    "cur": "SAR"
    }
   },
   "school_done": {
