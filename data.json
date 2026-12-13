@@ -1046,6 +1046,13 @@
     "category": "Groceries",
     "note": "Groceries",
     "cur": "SAR"
+   },
+   "e1797147542001": {
+    "date": "2026-12-13",
+    "amount": 390,
+    "category": "Gifts",
+    "note": "To home",
+    "cur": "SAR"
    }
   },
   "school_done": {
