@@ -1067,6 +1067,13 @@
     "category": "Shopping",
     "note": "Gold",
     "cur": "SAR"
+   },
+   "e1797358678779": {
+    "date": "2026-12-15",
+    "amount": 260,
+    "category": "Gifts",
+    "note": "To home",
+    "cur": "SAR"
    }
   },
   "school_done": {
