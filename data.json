@@ -1074,6 +1074,13 @@
     "category": "Gifts",
     "note": "To home",
     "cur": "SAR"
+   },
+   "e1797358690351": {
+    "date": "2026-12-15",
+    "amount": 100,
+    "category": "Transport & Fuel",
+    "note": "Taxi",
+    "cur": "SAR"
    }
   },
   "school_done": {
