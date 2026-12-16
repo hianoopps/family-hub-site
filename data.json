@@ -1095,6 +1095,13 @@
     "category": "Gifts",
     "note": "To home",
     "cur": "SAR"
+   },
+   "e1797452678385": {
+    "date": "2026-12-16",
+    "amount": 851,
+    "category": "Education",
+    "note": "Books malu",
+    "cur": "SAR"
    }
   },
   "school_done": {
