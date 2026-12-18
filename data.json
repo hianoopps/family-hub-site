@@ -1102,6 +1102,13 @@
     "category": "Education",
     "note": "Books malu",
     "cur": "SAR"
+   },
+   "e1797621475637": {
+    "date": "2026-12-19",
+    "amount": 230,
+    "category": "Gifts",
+    "note": "To home",
+    "cur": "SAR"
    }
   },
   "school_done": {
