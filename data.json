@@ -1109,6 +1109,13 @@
     "category": "Gifts",
     "note": "To home",
     "cur": "SAR"
+   },
+   "e1797621523224": {
+    "date": "2026-12-19",
+    "amount": 1025,
+    "category": "Transport & Fuel",
+    "note": "Tickets to Bangalore",
+    "cur": "SAR"
    }
   },
   "school_done": {
