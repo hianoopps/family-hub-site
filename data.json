@@ -1116,6 +1116,13 @@
     "category": "Transport & Fuel",
     "note": "Tickets to Bangalore",
     "cur": "SAR"
+   },
+   "e1797863454096": {
+    "date": "2026-12-21",
+    "amount": 6400,
+    "category": "Transport & Fuel",
+    "note": "Tickets return",
+    "cur": "SAR"
    }
   },
   "school_done": {
